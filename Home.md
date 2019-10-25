@@ -31,6 +31,6 @@ you can investigate in [jqdatasdk](https://www.joinquant.com/help/api/help?name=
 ### stock_oracle_plus.ipynb  """简单的每日回测工具脚本"""
 - class KLYHStrategy
 - class IndexStockBeta
-### stock_mstrategy_plus.ipynb  """低估值买入多指数组合策略,聚宽平台运行"""
+### stock_mstrategy_plus.ipynb   """低估值买入多指数组合策略,聚宽平台运行"""
 - class KLYHStrategy
 - class IndexStockBeta
