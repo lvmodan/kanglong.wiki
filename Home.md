@@ -7,6 +7,8 @@ you can investigate in [jqdatasdk](https://www.joinquant.com/help/api/help?name=
 
 # fund strategy:
 ### fund_oracle.py  """简单的每日回测工具脚本"""
+- class KLYHStrategy
+- class IndexStockBeta
 ### fund_mstrategy.py """低估值买入多指数组合策略,聚宽平台运行"""
 ------
 ### fund_oracle_test.ipynb """简单的每日回测工具脚本"""
