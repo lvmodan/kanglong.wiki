@@ -6,15 +6,15 @@ you cannot run py locally, since import jqdata only support in official web,
 you can investigate in [jqdatasdk](https://www.joinquant.com/help/api/help?name=JQData#%E5%85%B3%E4%BA%8EJQData%E3%80%81jqdatasdk%E5%92%8Cjqdata) instead.
 
 # fund strategy:
-### fund_oracle.py  
-### fund_mstrategy.py
+### fund_oracle.py  """简单的每日回测工具脚本"""
+### fund_mstrategy.py """低估值买入多指数组合策略,聚宽平台运行"""
 ------
-### fund_oracle_test.ipynb
-### fund_mstrategy.ipynb  
+### fund_oracle_test.ipynb """简单的每日回测工具脚本"""
+### fund_mstrategy.ipynb  """低估值买入多指数组合策略,聚宽平台运行"""
 
 # stock strategy:
-### stock_oracleplus.py
-### stock_mstrategyplus.py  
+### stock_oracleplus.py """简单的每日回测工具脚本"""
+### stock_mstrategyplus.py  """低估值买入多指数组合策略,聚宽平台运行"""
 ------
-### stock_oracle_plus.ipynb  
-### stock_mstrategy_plus.ipynb  
+### stock_oracle_plus.ipynb  """简单的每日回测工具脚本"""
+### stock_mstrategy_plus.ipynb  """低估值买入多指数组合策略,聚宽平台运行"""
